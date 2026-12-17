@@ -2,7 +2,7 @@ from typing import List
 
 
 def dumme_multiplikation(a:int, b:int):
-    if a == 1:
+    if a == 1: #Fall a = 1, daher b*1 = b
         return b
     if b ==1:
         return a+1
