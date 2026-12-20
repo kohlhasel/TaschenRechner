@@ -63,17 +63,38 @@ class TestAufgabeEins():
 
 
 
-class TestAufgabeZwei():
+#class TestAufgabeZwei():
     #Sowohl implementation2 als auch implementation sind valide Antworten um die höchsten n elemente einer Liste zu finden.
     # Was wurde bei der Auswahl der Asserts falsch gemacht, sodass einer der Tests scheitert und der andere erfolgreich ist?
+##    def test_findet_hoechste_5_implementation_1(self):
+        #Arrange
+#        liste=[1,2,3,4,5,6,7,8,9,10]
+        #Act
+#        result = groesste_n_zahlen_implementation_1(liste,5)
+        #Assert
+#        assert result == [6,7,8,9,10]
+
+
+#    def test_findet_hoechste_5_implementation_2(self):
+        #Arrange
+#        liste=[1,2,3,4,5,6,7,8,9,10]
+        #Act
+#        result = groesste_n_zahlen_implementation_2(liste,5)
+        #Assert
+#      assert result == [6,7,8,9,10]
+class TestAufgabeZwei():
     def test_findet_hoechste_5_implementation_1(self):
         #Arrange
         liste=[1,2,3,4,5,6,7,8,9,10]
         #Act
         result = groesste_n_zahlen_implementation_1(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
-
+        assert len(result) == 5
+        assert 6 in result
+        assert 7 in result
+        assert 8 in result
+        assert 9 in result
+        assert 10 in result
 
     def test_findet_hoechste_5_implementation_2(self):
         #Arrange
@@ -81,5 +102,13 @@ class TestAufgabeZwei():
         #Act
         result = groesste_n_zahlen_implementation_2(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
+        assert len(result) == 5
+        assert 6 in result
+        assert 7 in result
+        assert 8 in result
+        assert 9 in result
+        assert 10 in result
+
+
+
 
