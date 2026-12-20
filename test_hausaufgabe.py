@@ -14,8 +14,8 @@ class TestAufgabeEins():
         result = dumme_multiplikation(input1, input2)
         # Assert
         assert result == 30
-        
-   def test_happy_path_umgekehrt(self):
+
+    def test_happy_path_umgekehrt(self):
         '''Multiplikation funktioniert auch, wenn der erste Faktor größer als der zweite ist (a > b)'''
         # Arrange
         input1 = 6
