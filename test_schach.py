@@ -1,6 +1,6 @@
 import pytest
 
-from schach import Schachbrett, Koenig, Position, Bauer, Laeufer, Turm, Springer, gegner_farbe
+from schach import Schachbrett, Koenig, Position, Bauer, Laeufer, Turm, gegner_farbe
 
 
 @pytest.fixture()
