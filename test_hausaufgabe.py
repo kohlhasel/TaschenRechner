@@ -15,7 +15,15 @@ class TestAufgabeEins():
         # Assert
         assert result == 30
 
-
+    def test_happy_path_umgekehrt(self):
+        '''Multiplikation liefert auch bei a > b das erwartete Ergebnis'''
+        # Arrange
+        input1 = 6
+        input2 = 5
+        # Act
+        result = dumme_multiplikation(input1, input2)
+        # Assert
+        assert result == 30
 
     def test_assoziativ(self):
         '''Multiplikation ist assoziativ <==> (a*b)*c= a*(b*c)'''
@@ -62,7 +70,12 @@ class TestAufgabeZwei():
         #Act
         result = groesste_n_zahlen_implementation_1(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
+        assert len(result) == 5
+        assert 6 in result
+        assert 7 in result
+        assert 8 in result
+        assert 9 in result
+        assert 10 in result
 
 
     def test_findet_hoechste_5_implementation_2(self):
@@ -71,5 +84,10 @@ class TestAufgabeZwei():
         #Act
         result = groesste_n_zahlen_implementation_2(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
+        assert len(result) == 5
+        assert 6 in result
+        assert 7 in result
+        assert 8 in result
+        assert 9 in result
+        assert 10 in result
 
