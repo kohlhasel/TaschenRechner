@@ -35,7 +35,16 @@ class TestAufgabeEins():
         result = dumme_multiplikation(1, input)
         # Assert
         assert result == input
-
+        
+        def test_1_neutrales_element_rechts(self):
+        """Multiplikation mit 1 auf der rechten Seite"""
+        # Arrange
+        input = 5
+        # Act
+        result = dumme_multiplikation(input, 1)
+        # Assert
+        assert result == input
+        
     @pytest.mark.parametrize("faktor1,faktor2,expected,beschreibung"
             , [
                                      (1, 2, 2, 'positiv * positiv'),
