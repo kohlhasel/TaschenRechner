@@ -15,6 +15,15 @@ class TestAufgabeEins():
         # Assert
         assert result == 30
 
+    def test_happy_path_umgekehrt(self):
+        '''Multiplikation liefert auch bei a > b das erwartete Ergebnis'''
+        # Arrange
+        input1 = 6
+        input2 = 5
+        # Act
+        result = dumme_multiplikation(input1, input2)
+        # Assert
+        assert result == 30
 
 
     def test_assoziativ(self):
