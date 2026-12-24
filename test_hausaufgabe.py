@@ -17,6 +17,18 @@ class TestAufgabeEins():
 
 
 
+def test_kommutativ(self):
+        '''Multiplikation ist kommutativ <==> a*b = b*a (erster Faktor größer als zweiter)'''
+        # Arrange
+        input1 = 6
+        input2 = 5
+        # Act
+        result = dumme_multiplikation(input1, input2)
+        # Assert
+        assert result == 30
+
+
+
     def test_assoziativ(self):
         '''Multiplikation ist assoziativ <==> (a*b)*c= a*(b*c)'''
         # Arrange
