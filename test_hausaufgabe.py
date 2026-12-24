@@ -17,7 +17,7 @@ class TestAufgabeEins():
 
 
 
-def test_kommutativ(self):
+    def test_kommutativ(self):
         '''Multiplikation ist kommutativ <==> a*b = b*a (erster Faktor größer als zweiter)'''
         # Arrange
         input1 = 6
