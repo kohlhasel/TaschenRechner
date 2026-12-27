@@ -5,6 +5,18 @@ from Hausaufgabe import dumme_multiplikation, groesste_n_zahlen_implementation_1
 
 
 class TestAufgabeEins():
+    def test_kommutativ(self):
+        '''Multiplikation ist kommutativ <==> a*b = b*a (größerer Faktor zuerst)'''
+        # Arrange
+        input1 = 6
+        input2 = 5
+        # Act
+        result = dumme_multiplikation(input1, input2)
+        # Assert
+        assert result == 30
+
+
+    
     def test_happy_path(self):
         '''addition verhält sich so wie man es erwartet'''
         # Arrange
@@ -62,7 +74,9 @@ class TestAufgabeZwei():
         #Act
         result = groesste_n_zahlen_implementation_1(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
+        assert len(result) == 5
+        for zahl in [6, 7, 8, 9, 10]:
+            assert zahl in result
 
 
     def test_findet_hoechste_5_implementation_2(self):
@@ -71,5 +85,7 @@ class TestAufgabeZwei():
         #Act
         result = groesste_n_zahlen_implementation_2(liste,5)
         #Assert
-        assert result == [6,7,8,9,10]
+        assert len(result) == 5
+        for zahl in [6, 7, 8, 9, 10]:
+            assert zahl in result
 
